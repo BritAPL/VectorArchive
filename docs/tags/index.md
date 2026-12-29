@@ -5,7 +5,7 @@ title: Tags
 
 The articles by subject. An article may carry more than one tag.
 
-[language design](#tag-language-design) (278) · [standards](#tag-standards) (42) · [programming techniques](#tag-programming-techniques) (531) · [performance](#tag-performance) (90) · [system interfaces](#tag-system-interfaces) (202) · [implementations](#tag-implementations) (506) · [applications](#tag-applications) (237) · [data and files](#tag-data-and-files) (88) · [graphics](#tag-graphics) (111) · [user interfaces](#tag-user-interfaces) (158) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (381) · [education](#tag-education) (296) · [development practice](#tag-development-practice) (158) · [APL in perspective](#tag-APL-in-perspective) (171) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (832) · [competitions and puzzles](#tag-competitions-and-puzzles) (143) · [humour](#tag-humour) (64) · [reviews](#tag-reviews) (148)
+[language design](#tag-language-design) (279) · [standards](#tag-standards) (42) · [programming techniques](#tag-programming-techniques) (533) · [performance](#tag-performance) (90) · [system interfaces](#tag-system-interfaces) (203) · [implementations](#tag-implementations) (507) · [applications](#tag-applications) (237) · [data and files](#tag-data-and-files) (89) · [graphics](#tag-graphics) (111) · [user interfaces](#tag-user-interfaces) (158) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (381) · [education](#tag-education) (296) · [development practice](#tag-development-practice) (159) · [APL in perspective](#tag-APL-in-perspective) (171) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (832) · [competitions and puzzles](#tag-competitions-and-puzzles) (143) · [humour](#tag-humour) (64) · [reviews](#tag-reviews) (148)
 
 ## language design { #tag-language-design }
 
@@ -199,6 +199,7 @@ The articles by subject. An article may carry more than one tag.
 - 16:2 [Data Domains](../art10002170/), Phil Chastney
 - 16:3 [SHARP APL Operators](../art10000770/), Dan Baronet
 - 16:4 [SHARP APL Tasks](../art10000780/), Dan Baronet
+- 16:4 [Stack Operations](../art10002180/), Phil Chastney
 - 17:3 [What about a solution in K?](../v17n3-p34-what-about-a-solution-in-k/), Stefano Lanzavecchia
 - 17:3 [J-ottings 27: Obverse to Adverse :.:: a Trip along the Brailleway](../art10010410/), Norman Thomson
 - 17:3 [Reflexive Data Domains](../art10002190/), Phil Chastney
@@ -669,8 +670,10 @@ The articles by subject. An article may carry more than one tag.
 - 16:3 [Letter: PROPER Capitals](../art10004530/), Adam Kertesz
 - 16:3 [At Play With J: We’ll Cross that Bridge when we Come to it](../art10005590/), Eugene McDonnell
 - 16:3 [Sending MIDI Messages to a Sound-Card with J](../art10006150/), Martin Neitzel
+- 16:4 [J-ottings 24: One Foot in the Grade](../art10010380/), Norman Thomson
 - 16:4 [Hacker's Corner: Using and Abusing Watchpoints in APL+Win 3.6](../art10013480/), Adrian Smith
 - 16:4 [At Play with J: An Open and Shut Case](../art10005600/), Eugene McDonnell
+- 16:4 [Literate Programming with J and noweb](../art10006160/), Martin Neitzel
 - 17:1 [Zark Newsletter Extracts](../v17n1-p30-zark-newsletter-extracts/), Jon Sandles
 - 17:1 [J-ottings 25: The I-spy book of J](../art10010390/), Norman Thomson
 - 17:1 [Introduction to Tree Searching in APL: Using the Tic Tac Toe Game in 3D](../art10000790/), Dan Baronet
@@ -1118,6 +1121,7 @@ The articles by subject. An article may carry more than one tag.
 - 16:3 [Setting up a www-server with Dyalog APL, IIS, ISAP and NT](../art10005180/), Janne Mäenpää
 - 16:3 [Sending MIDI Messages to a Sound-Card with J](../art10006150/), Martin Neitzel
 - 16:4 [VML– Vector Graphics on the Internet](../art10013490/), Adrian Smith
+- 16:4 [Exploring ActiveX Data Objects from Dyalog APL](../art10004550/), J. Korablev, G. Roche
 - 17:1 [OOF: Getting a better Grip on OLE Objects](../art10004570/), Morten Kromberg
 - 17:2 [Driving the Windows GUI and COM from Dyalog APL Version 9.0](../art10002920/), Peter Donnelly
 - 17:2 [R.I.P. OOF](../art10004580/), Morten Kromberg
@@ -1518,6 +1522,7 @@ The articles by subject. An article may carry more than one tag.
 - 16:4 [News from Sustaining Members](../art10013990/)
 - 16:4 [Unix APL Power Shootout (Part 1)](../art10003650/), Bob Hoekstra
 - 16:4 [SHARP APL Tasks](../art10000780/), Dan Baronet
+- 16:4 [Stack Operations](../art10002180/), Phil Chastney
 - 16:4 [Hacker's Corner: Using and Abusing Watchpoints in APL+Win 3.6](../art10013480/), Adrian Smith
 - 17:1 [Report: Vendor forum 19th May 2000](../art10005200/), Jonathan Manktelow
 - 17:1 [News from Sustaining Members](../art10014000/)
@@ -1985,6 +1990,7 @@ The articles by subject. An article may carry more than one tag.
 - 15:4 [Memory Mapped Files in J](../art10001410/), Chris Burke
 - 15:4 [Filecheck: Another Utility for the Dyalog Session](../art10003620/), Bob Hoekstra
 - 16:1 [Windows BMP Files and J](../v16n1-p95-windows-bmp-files-and-j/), Brook Anthony Schofield
+- 16:4 [Exploring ActiveX Data Objects from Dyalog APL](../art10004550/), J. Korablev, G. Roche
 - 17:2 [Limbering Up: Comma-Delimited Data](../v17n2-p31-limbering-up-comma-delimited-data/), Gary A. Bergquist
 - 17:3 [Utility Corner: Comma-Delimited Data](../v17n3-p28-utility-corner-comma-delimited-data/), Gary A. Bergquist
 - 17:3 [What about a solution in K?](../v17n3-p34-what-about-a-solution-in-k/), Stefano Lanzavecchia
@@ -3121,6 +3127,7 @@ The articles by subject. An article may carry more than one tag.
 - 16:1 [GUI and Closed Systems](../art10001570/), Anthony Camacho
 - 16:1 [Purging Name Pollution in APL+Win](../art10000440/), Ajay Askoolum
 - 16:4 [Editorial 16.4](../art10013470/), Stefano Lanzavecchia
+- 16:4 [Literate Programming with J and noweb](../art10006160/), Martin Neitzel
 - 17:1 [ZarkWin: Windows Programming without ⎕WI](../art10000950/), Gary A. Bergquist
 - 17:1 [Taking the \*Migraine\* out of \*Migration\*](../art10003170/), Walter G. Fil
 - 17:1 [Technical Correspondence: Vector Jan 2000: Utility Corner (pp. 27-35)](../v17n1-p106-technical-correspondence/), H.J. Veenendaal

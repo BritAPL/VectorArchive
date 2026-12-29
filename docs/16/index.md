@@ -132,7 +132,7 @@ hide: [toc]
     | 9 | [APL Product Guide](../16/4/VOL.16-NO.4-APRIL-2000.pdf#page=11) (PDF) | Gill Smith |
     |  | The Education Vector |  |
     | 24 | &emsp;[Zark Newsletter Extracts](../16/4/VOL.16-NO.4-APRIL-2000.pdf#page=26) (PDF) | edited by Jon Sandles |
-    | 34 | &emsp;[J-ottings 24: One Foot in the Grade](../art10010380/) (PDF only) | Norman Thomson |
+    | 34 | &emsp;[J-ottings 24: One Foot in the Grade](../art10010380/) | Norman Thomson |
     |  | **REVIEW** |  |
     | 39 | [Unix APL Power Shootout (Part 1)](../art10003650/) | Bob Hoekstra |
     |  | **RECENT MEETINGS - Finnish Forests** |  |
@@ -141,14 +141,14 @@ hide: [toc]
     | 68 | [Analysing Blackjack with APL](../art10002400/) | Ian Clark |
     |  | **GENERAL ARTICLES** |  |
     | 75 | [SHARP APL Tasks](../art10000780/) | Dan Baronet |
-    | 84 | [Stack Operations](../art10002180/) (PDF only) | Phil Chastney |
+    | 84 | [Stack Operations](../art10002180/) | Phil Chastney |
     |  | **TECHNICAL SECTION** |  |
     | 95 | [Hacker’s Corner: Using and Abusing Watchpoints in APL+Win 3.6](../16/4/VOL.16-NO.4-APRIL-2000.pdf#page=97) (PDF) | Adrian Smith |
     | 95 | &emsp;[Hacker’s Corner: Using Watchpoints in APL+Win 3.6](../art10008890/) (PDF only) | Adrian Smith |
     | 95 | &emsp;[Hacker's Corner: Using and Abusing Watchpoints in APL+Win 3.6](../art10013480/) | Adrian Smith |
     | 99 | [At Play with J: An Open and Shut Case](../art10005600/) | Gene McDonnell |
-    | 107 | [Literate Programming with J and noweb](../art10006160/) (PDF only) | Martin Neitzel |
-    | 116 | [Exploring ActiveX Data Objects from a Dyalog APL Point of View](../art10004550/) (PDF only) | Korablev, Roche |
+    | 107 | [Literate Programming with J and noweb](../art10006160/) | Martin Neitzel |
+    | 116 | [Exploring ActiveX Data Objects from a Dyalog APL Point of View](../art10004550/) | Korablev, Roche |
     | 128 | [Index to Vols 1-16](../16/4/VOL.16-NO.4-APRIL-2000.pdf#page=130) (PDF) |  |
     | 143 | [Index to Advertisers](../16/4/VOL.16-NO.4-APRIL-2000.pdf#page=145) (PDF) |  |
 

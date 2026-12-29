@@ -5,7 +5,7 @@ title: Tags
 
 The articles by subject. An article may carry more than one tag.
 
-[language design](#tag-language-design) (276) · [standards](#tag-standards) (41) · [programming techniques](#tag-programming-techniques) (527) · [performance](#tag-performance) (89) · [system interfaces](#tag-system-interfaces) (198) · [implementations](#tag-implementations) (505) · [applications](#tag-applications) (236) · [data and files](#tag-data-and-files) (88) · [graphics](#tag-graphics) (108) · [user interfaces](#tag-user-interfaces) (155) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (378) · [education](#tag-education) (294) · [development practice](#tag-development-practice) (157) · [APL in perspective](#tag-APL-in-perspective) (171) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (831) · [competitions and puzzles](#tag-competitions-and-puzzles) (143) · [humour](#tag-humour) (63) · [reviews](#tag-reviews) (146)
+[language design](#tag-language-design) (278) · [standards](#tag-standards) (42) · [programming techniques](#tag-programming-techniques) (531) · [performance](#tag-performance) (90) · [system interfaces](#tag-system-interfaces) (202) · [implementations](#tag-implementations) (506) · [applications](#tag-applications) (237) · [data and files](#tag-data-and-files) (88) · [graphics](#tag-graphics) (111) · [user interfaces](#tag-user-interfaces) (158) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (381) · [education](#tag-education) (296) · [development practice](#tag-development-practice) (158) · [APL in perspective](#tag-APL-in-perspective) (171) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (832) · [competitions and puzzles](#tag-competitions-and-puzzles) (143) · [humour](#tag-humour) (64) · [reviews](#tag-reviews) (148)
 
 ## language design { #tag-language-design }
 
@@ -72,6 +72,8 @@ The articles by subject. An article may carry more than one tag.
 - 7:2 [A Dictionary of J](../art10004000/), Ken Iverson
 - 7:2 [Comparison Tolerance Explained](../art10009970/), Norman Thomson
 - 7:3 [Object Oriented Programming and APL](../art10004130/), Zdenek V Jizba
+- 7:4 [Thoughts on J←f g h](../art10004220/), Maurice Jordan
+- 7:4 [A Note on the Match Function in APL](../art10004410/), Joseph L.F. De Kerf
 - 8:2 [Guest Editorial: Wanted: Programmer Support](../v8n2-p3-guest-editorial/), Gregg W Taylor
 - 8:2 [Tuesday 6 August](../v8n2-p70-tuesday-6th-aug/), Anthony Camacho, Sylvia Camacho, Jonathan Barman, Ray Cannon
 - 8:2 [Panel “Is J a Dialect of APL?”](../art10000590/), Jonathan Barman, Anthony Camacho
@@ -309,6 +311,7 @@ The articles by subject. An article may carry more than one tag.
 - 6:2 [Punctuation in APL](../art10004370/), Joseph De Kerf
 - 7:1 [APL Standards Update](../v7n1-p124-apl-standards-update/), Dave Ziemann
 - 7:1 [A Survey of ⎕NC](../art10004390/), Joseph L.F. de Kerf
+- 7:4 [A Note on the Match Function in APL](../art10004410/), Joseph L.F. De Kerf
 - 8:2 [Tuesday 6 August](../v8n2-p70-tuesday-6th-aug/), Anthony Camacho, Sylvia Camacho, Jonathan Barman, Ray Cannon
 - 8:2 [Suggested Standards for a Component File System at a Commercial APL Site](../art10001780/), Ray Cannon
 - 8:2 [ASWI Programming Standards](../art10000870/), FHD v.Batenburg, TRC Bonnema, L v.Geldrop, H v.Loon, B Smoor
@@ -446,6 +449,10 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [Hackers Corner: Check that Disk!](../v7n3-p125-hackers-corner-check-that-disk/), Adrian Smith
 - 7:3 [Workspace search function](../v7n3-p126-workspace-search-function/), Peter Branson
 - 7:3 [Problems for APL Buffs (III)](../art10004140/), Zdenek V Jizba
+- 7:4 [Execution Time](../art10009640/), Alan Sykes
+- 7:4 [The Ideal Screen Editor](../art10001490/), Anthony Camacho
+- 7:4 [APL Graphics - First Principles](../art10006340/), Graham Parkhouse
+- 7:4 [Thoughts on J←f g h](../art10004220/), Maurice Jordan
 - 7:4 [The Steam Hammer and the Fly](../art10004640/), Gérard Langlet
 - 8:1 [Labelling](../art10009670/), Alan Sykes
 - 8:1 [Beaton’s Recipe for Least Squares](../art10000090/), Jake Ansell, Alan Sykes
@@ -900,6 +907,7 @@ The articles by subject. An article may carry more than one tag.
 - 7:2 [Searching for Strings in Strings](../art10009610/), Alan Sykes
 - 7:3 [First Catch your Function: the STSC Compiler](../art10001740/), Ray Cannon
 - 7:3 [APL\*PLUS/PC Release 10](../art10000580/), Jonathan Barman
+- 7:4 [Writing Assembly Language Functions for ⎕NA](../art10003270/), Allan Gay
 - 7:4 [The Steam Hammer and the Fly](../art10004640/), Gérard Langlet
 - 8:2 [Hackers’ Corner: Fast Filing with ∆pack](../art10008390/), Adrian Smith
 - 8:3 [APL and J: Some Benchmarks](../art10007340/), Malcolm Rigg
@@ -1027,6 +1035,10 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [PostScript Graphics in APL](../art10008360/), Adrian Smith
 - 7:3 [Hackers Corner: Check that Disk!](../v7n3-p125-hackers-corner-check-that-disk/), Adrian Smith
 - 7:3 [Mice do it on the Mat](../art10001760/), Ray Cannon
+- 7:4 [The Trials and Tribulations of using GSS Graphics with APL\*PLUS/PC](../art10005950/), George MacLeod
+- 7:4 [Writing Assembly Language Functions for ⎕NA](../art10003270/), Allan Gay
+- 7:4 [Mandelbrot Sets](../art10001770/), Ray Cannon
+- 7:4 [Full Screen Methods with APL2](../art10001180/), Peter Branson
 - 8:1 [Programming for Events in Dyalog](../art10002880/), Peter Donnelly
 - 8:1 [An Interface Between APL2 and the X Window System](../art10004090/), JR Jensen, KA Beaty
 - 8:2 [X-Windows interfaces from APL](../v8n2-p11-x-windows-interfaces-from-apl/), Richard Nabavi
@@ -1313,6 +1325,7 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [APL\*PLUS/PC Release 10](../art10000580/), Jonathan Barman
 - 7:3 [Soviet APL: a Historical Outline](../art10006010/), Alexei I. Miroshnikov
 - 7:3 [Packaged Workspaces in APL2/370](../v7n3-p127-packaged-workspaces-in-apl2-370/), Nicholas Small
+- 7:4 [APL.68000 Level II](../art10003530/), Iain Hayward
 - 8:1 [Editorial: Windows and APL](../v8n1-p3-editorial/), Jonathan Barman
 - 8:1 [“APL Under Windows”](../v8n1-p7-apl-under-windows/), Adrian Smith
 - 8:1 [News from Sustaining Members](../v8n1-p11-news-from-sustaining-members/), Alison Chatterton
@@ -1755,6 +1768,7 @@ The articles by subject. An article may carry more than one tag.
 - 7:2 [APL Product Guide](../v7n2-p33-apl-product-guide/), Alison Chatterton
 - 7:3 [APL Product Guide](../v7n3-p50-apl-product-guide/), Alison Chatterton
 - 7:3 [Field Trip to Rowntree Mackintosh](../v7n3-p93-field-trip-to-rowntree-mackintosh/), Sylvia Camacho, Jonathan Martin
+- 7:4 [The ASL Regression Shelf](../art10009650/), Alan Sykes
 - 8:1 [APL Product Guide](../v8n1-p49-apl-product-guide/), Alison Chatterton
 - 8:1 [The Art of Amazement](../v8n1-p60-the-art-of-amazement/)
 - 8:1 [Integrated System for Demographic Investigations](../art10006970/), Victor V. Ponomaryov
@@ -2043,6 +2057,9 @@ The articles by subject. An article may carry more than one tag.
 - 7:1 [Hackers Corner: Lots More VGA Colours](../v7n1-p110-hackers-corner-lots-more-vga-colours/), Adrian Smith
 - 7:3 [WAGS: a Graphics Specification Language for ASL](../art10006260/), Tony O’Hagan
 - 7:3 [PostScript Graphics in APL](../art10008360/), Adrian Smith
+- 7:4 [The Trials and Tribulations of using GSS Graphics with APL\*PLUS/PC](../art10005950/), George MacLeod
+- 7:4 [APL Graphics - First Principles](../art10006340/), Graham Parkhouse
+- 7:4 [Mandelbrot Sets](../art10001770/), Ray Cannon
 - 8:1 [Hackers Corner: Proportional Tables in PostScript](../art10008380/), Adrian Smith
 - 8:1 [An Interface Between APL2 and the X Window System](../art10004090/), JR Jensen, KA Beaty
 - 8:2 [Desk Top Publishing on the Cheap](../art10003560/), Richard Hill
@@ -2156,6 +2173,9 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [Windows 3: the Implications for APL](../v7n3-p61-windows-3-the-implications-for-apl/), Adrian Smith
 - 7:3 [PostScript Support for APL under Windows](../v7n3-p128-postscript-support-for-apl-under-windows/), George MacLeod
 - 7:3 [Mice do it on the Mat](../art10001760/), Ray Cannon
+- 7:4 [The Ideal Screen Editor](../art10001490/), Anthony Camacho
+- 7:4 [A Nesting Editor for STSC’s APL\*PLUS/PC](../art10003140/), Olle Evero
+- 7:4 [Full Screen Methods with APL2](../art10001180/), Peter Branson
 - 8:1 [Editorial: Windows and APL](../v8n1-p3-editorial/), Jonathan Barman
 - 8:1 [“APL Under Windows”](../v8n1-p7-apl-under-windows/), Adrian Smith
 - 8:1 [Dyalog APL/X](../art10007860/), John Searle
@@ -2367,6 +2387,9 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [WAGS: a Graphics Specification Language for ASL](../art10006260/), Tony O’Hagan
 - 7:3 [Problems for APL Buffs (III)](../art10004140/), Zdenek V Jizba
 - 7:4 [Shape, Ravel and Roll](../art10009270/), Walter Spunde
+- 7:4 [The Genesis of ASL (2): October 1988](../art10006270/), Tony O’Hagan
+- 7:4 [The ASL Regression Shelf](../art10009650/), Alan Sykes
+- 7:4 [Mandelbrot Sets](../art10001770/), Ray Cannon
 - 8:1 [Multiple Curve Fitting](../v8n1-p20-multiple-curve-fitting/), C.E. Williams
 - 8:1 [Let’s Integrate – Using APL](../art10009660/), Alan Sykes
 - 8:1 [The Random Vector](../v8n1-p33-the-random-vector/), David Eastwood
@@ -2807,6 +2830,8 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [An APL SCRIPT Function](../art10009620/), Alan Sykes
 - 7:3 [A to B or not A to B?](../art10009630/), Alan Sykes
 - 7:4 [Shape, Ravel and Roll](../art10009270/), Walter Spunde
+- 7:4 [Execution Time](../art10009640/), Alan Sykes
+- 7:4 [ZARK: an APL Tutor for APL\*PLUS/PC](../art10010620/), Emily Timson
 - 8:1 [The Education Vector](../v8n1-p17-the-education-vector/), Alan Sykes
 - 8:1 [Letter from Julian Vincent](../v8n1-p19-letter-from-julian-vincent/), Julian Vincent
 - 8:1 [Letter from Manfred Storn](../v8n1-p19-letter-from-manfred-storn/), Manfred Storn
@@ -3037,6 +3062,7 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [A to B or not A to B?](../art10009630/), Alan Sykes
 - 7:3 [Workspace search function](../v7n3-p126-workspace-search-function/), Peter Branson
 - 7:3 [Packaged Workspaces in APL2/370](../v7n3-p127-packaged-workspaces-in-apl2-370/), Nicholas Small
+- 7:4 [A Nesting Editor for STSC’s APL\*PLUS/PC](../art10003140/), Olle Evero
 - 7:4 [The Steam Hammer and the Fly](../art10004640/), Gérard Langlet
 - 8:1 [ASL: The Basic Statistics Volume](../art10000100/), Jake Ansell
 - 8:2 [ASL - where have we got to and where do we go from here?](../v8n2-p49-asl-where-have-we-got-to/), Tony O'Hagan
@@ -3884,6 +3910,7 @@ The articles by subject. An article may carry more than one tag.
 - 7:3 [Field Trip to Rowntree Mackintosh](../v7n3-p93-field-trip-to-rowntree-mackintosh/), Sylvia Camacho, Jonathan Martin
 - 7:3 [APL91 Update](../v7n3-p99-apl91-update/), Charles Schulz
 - 7:3 [Soviet APL: a Historical Outline](../art10006010/), Alexei I. Miroshnikov
+- 7:4 [The Genesis of ASL (2): October 1988](../art10006270/), Tony O’Hagan
 - 8:1 [Quick Reference Diary 1991](../v8n1-p5-quick-reference-diary/)
 - 8:1 [SIGAPL is international](../v8n1-p7-sigapl-is-international/), Dick Bowman
 - 8:1 [British APL Association: Summary of Annual Accounts](../v8n1-p8-summary-of-accounts/), Nicholas Small
@@ -4613,6 +4640,7 @@ The articles by subject. An article may carry more than one tag.
 - 6:4 [Goodbye, and thanks for all the Fish!](../v6n4-p126-goodbye-and-thanks-for-all-the-fish/)
 - 7:1 [The INVERSE operator in APL2.5](../v7n1-p117-inverse-operator-in-apl2-5/), I. Phelfritt (née Leigh)
 - 7:1 [Surely There Must Be a Better Way ...](../v7n1-p120-surely-there-must-be-a-better-way/), Adrian Smith
+- 7:4 [Writing Assembly Language Functions for ⎕NA](../art10003270/), Allan Gay
 - 8:3 [Everybody is welcome](../v8n3-p11-everybody-is-welcome/), Phil Last
 - 8:4 [APL Goes Fuzzy](../v8n4-p77-apl-goes-fuzzy/), Oleg Pöhl
 - 9:1 [Six Months in the Life of VECTOR](../v9n1-p50-six-months-in-the-life-of-vector/), John Searle
@@ -4715,6 +4743,8 @@ The articles by subject. An article may carry more than one tag.
 - 7:1 [Powertools/CUA](../art10008340/), Adrian Smith
 - 7:1 [Book Announcement: APL with a Mathematical Accent](../v7n1-p57-apl-with-a-mathematical-accent/), Norman Thomson
 - 7:3 [APL\*PLUS/PC Release 10](../art10000580/), Jonathan Barman
+- 7:4 [ZARK: an APL Tutor for APL\*PLUS/PC](../art10010620/), Emily Timson
+- 7:4 [APL.68000 Level II](../art10003530/), Iain Hayward
 - 8:1 [Zark Update](../v8n1-p59-zark-update/), Gary A. Bergquist
 - 8:1 [The Art of Amazement](../v8n1-p60-the-art-of-amazement/)
 - 8:1 [Dyalog APL/X](../art10007860/), John Searle

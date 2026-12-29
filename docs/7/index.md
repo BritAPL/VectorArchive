@@ -151,7 +151,7 @@ hide: [toc]
     | 130 | [Mice do it on the Mat](../art10001760/) | Ray Cannon |
     | 136 | [Problems for APL Buffs (III)](../art10004140/) | Zdenek V Jizba |
     | 143 | [Index to Advertisers](../7/3/VOL.7-NO.3-JANUARY-1991.pdf#page=149) (PDF) |  |
-    |  | [Mandelbrot Sets](../art10001750/) (PDF only) | Ray Cannon |
+    |  | [Mandelbrot Sets](../art10001770/) | Ray Cannon |
 
     [PDF of the whole issue](3/VOL.7-NO.3-JANUARY-1991.pdf)
 
@@ -170,27 +170,27 @@ hide: [toc]
     | 11 | [APL91 Abstracts](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=13) (PDF) |  |
     | 17 | [The Education Vector](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=19) (PDF) | Alan Sykes |
     | 19 | &emsp;[Shape, Ravel and Roll](../art10009270/) | Walter Spunde |
-    | 25 | &emsp;[Execution Time](../art10009640/) (PDF only) | Alan Sykes |
+    | 25 | &emsp;[Execution Time](../art10009640/) | Alan Sykes |
     | 33 | [The Random Vector](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=35) (PDF) | David Eastwood |
-    | 36 | &emsp;[The Genesis of ASL (2)](../art10006270/) (PDF only) | Tony O’Hagan |
-    | 41 | &emsp;[The Regression Shelf](../art10009650/) (PDF only) | Alan Sykes |
+    | 36 | &emsp;[The Genesis of ASL (2)](../art10006270/) | Tony O’Hagan |
+    | 41 | &emsp;[The Regression Shelf](../art10009650/) | Alan Sykes |
     |  | **REVIEWS** |  |
     | 52 | [APL Product Guide](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=54) (PDF) | Alison Chatterton |
-    | 62 | [ZARK: an APL Tutor](../art10010620/) (PDF only) | Emily Timson |
-    | 67 | [APL.68000 Level II](../art10003530/) (PDF only) | Iain Hayward |
+    | 62 | [ZARK: an APL Tutor](../art10010620/) | Emily Timson |
+    | 67 | [APL.68000 Level II](../art10003530/) | Iain Hayward |
     | 74 | [APL\*PLUS/PC PostScript Support](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=76) (PDF) | Adrian Smith |
     |  | **RECENT MEETINGS** |  |
-    | 76 | [GSS Graphics with APL\*PLUS/PC](../art10005950/) (PDF only) | George MacLeod |
-    | 78 | [The Ideal Screen Editor](../art10001490/) (PDF only) | Anthony Camacho |
-    | 83 | [APL Graphics - First Principles](../art10006340/) (PDF only) | Graham Parkhouse |
+    | 76 | [GSS Graphics with APL\*PLUS/PC](../art10005950/) | George MacLeod |
+    | 78 | [The Ideal Screen Editor](../art10001490/) | Anthony Camacho |
+    | 83 | [APL Graphics - First Principles](../art10006340/) | Graham Parkhouse |
     |  | **GENERAL ARTICLES** |  |
-    | 100 | [Writing Assembly Language Functions for ⎕NA](../art10003270/) (PDF only) | Allan Gay |
-    | 110 | [Mandelbrot Sets](../art10001770/) (PDF only) | Ray Cannon |
+    | 100 | [Writing Assembly Language Functions for ⎕NA](../art10003270/) | Allan Gay |
+    | 110 | [Mandelbrot Sets](../art10001770/) | Ray Cannon |
     |  | **TECHNICAL SECTION** |  |
-    | 116 | [NED: A nesting editor for APL\*PLUS/PC](../art10003140/) (PDF only) | Olle Evero |
-    | 119 | [Thoughts on J←f g h](../art10004220/) (PDF only) | Maurice Jordan |
-    | 126 | [Full Screen Methods with APL2](../art10001180/) (PDF only) | Peter Branson |
-    | 133 | [A Note on the Match Function in APL](../art10004410/) (PDF only) | Joseph L.F. De Kerf |
+    | 116 | [NED: A nesting editor for APL\*PLUS/PC](../art10003140/) | Olle Evero |
+    | 119 | [Thoughts on J←f g h](../art10004220/) | Maurice Jordan |
+    | 126 | [Full Screen Methods with APL2](../art10001180/) | Peter Branson |
+    | 133 | [A Note on the Match Function in APL](../art10004410/) | Joseph L.F. De Kerf |
     | 138 | [The Steam-Hammer and the Fly](../art10004640/) | Gerard A Langlet |
     | 143 | [Index to Advertisers](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=145) (PDF) |  |
 

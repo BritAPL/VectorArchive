@@ -1,48 +1,97 @@
 ---
 vid: '10003140'
-title: 'NED: a Nesting Editor for APL*PLUS/PC'
+title: A Nesting Editor for STSC’s APL*PLUS/PC
 authors:
 - Olle Evero
 volume: '7'
 issue: '4'
 page: '116'
-status: not online
+transcribed: from page images of VOL.7-NO.4-APRIL-1991.pdf, pages 118–120 (printed 116–118); Claude, 2026-12-29
+review: draft
+tags:
+- development practice
+- user interfaces
+queries:
+- 'The contents page of the Technical Section (p.115) calls this “NED: A nesting editor for APL*PLUS/PC”, and the index “NED: A nesting editor”; the title here is the one printed over the article.'
+status: transcribed
 issue_tab: n4-april-1991
 ---
 
-Olle Evero
+*Transcribed from the printed issue; not yet reviewed. [Read it in the PDF of the issue, page 116](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=118)*
+{ .transcribed }
+
+by Olle Evero (Evestic AB)
 { .byline }
 
-The text of this article is not yet online.
+Though nested variables were first introduced in 2nd generation APL, nested functions had been there all the time. The concept of nesting is actually central to control flow in APL. Typical APL code contains functions calling functions, calling yet other functions - all the activity that is monitored by the State Indicator.
 
-[Read it in the PDF of the issue, page 116](../7/4/VOL.7-NO.4-APRIL-1991.pdf#page=118)
+This boxes-within-boxes approach is of course absolutely trivial, almost a natural law of computing. Maybe the triviality accounts for its lack of support in the average APL development platform.
 
-<details class="ocr">
-<summary>Unedited OCR text, machine-read from the scan: it contains errors, and its APL is wrong. Shown for searching; read the PDF.</summary>
-<p>VECTOR Vol.7 No.4</p>
-<p>A Nesting Editor for STSC s APL*PLUS/PC by Olle Evero (Evestic AB)</p>
-<p>Though nested variables were first introduced in 2nd generation APL, nested functions had beenthere all the time. The conceptof nesting is actually central to control flow in APL. Typical APL code contains functions calling functions, calling yet other functions - all the activity that is monitored by the State Indicator.</p>
-<p>This boxes-within-boxes approachis of course absolutely trivial, almost a natural law of computing. Maybe thetriviality accounts for its lack of support in the average APL developmentplatform.</p>
-<p>However, do notfear, rescue is at hand... I give you (drumroll, please): VED, the Nesting Editor! NED is a simple cover to the STSC OFDIT command,that will help you explore and maintain an application in a natural, nested way.</p>
-<p>Picture yourself using OZDIT? to browse through the main function of a system, called MAINMENU. Suddenly(in the middleof line 13, say), you stop dead in yourtracks. Before you is a reference to another function FOO44. Of course, you need to know whatit contains.</p>
-<p>Normally, you would haveto exit the editor and start another editing session on FOO4u4 to find out. But since you are using NED, you just place the cursor over Foou4 and pressctrl-E (or ctrl-Q). This takes you immediately into DEDIT with Foouu, After finishing browsing FOO44, simply place the cursor on an empty space in the function andpressctrl-E once more. This returns you to MAINMENU, at the exact spot where youleft (line 13, remember?).</p>
-<p>Well, there you have the whole idea: navigating the code structure of an application in a fashion similarto the application itself. Here follows the APL:</p>
-<p>116</p>
-<p>VECTOR Vol.7 No.4</p>
-<p>VA NED 8;C;D;8;F;G;H;X;N;DELX ;DWINDOW</p>
-<p>C1] [2] a WNesting Editor for APL objects. Example cal NED 'MAINMENU' Ca] a A = ambivalent argument, unassigned at invocation Ca] a B = valid APL object name cs a O70 assumed to be i Olle Evero, Evestic AB [6] ee [7] GELX«'OS0UND 140 2000+LX' a beep and exit at error ce OWINDOW+ 0 0 24 80 A set window C9] &gt;(2=DNVC 'A'}/L0 a skip init status string if A exists C10] ACB oO sbi a init status string, skip append £11] LO:AeB,' ',A A append status string if A assigned C12) Li: 24 0 1 a0 UOWPUT a0tdA A put status string onto status line £13) +(O40NC B)/L1i5 o QINEUF 262 70 ,~1+0AViB a new object changed to fn (414] LAS:DEDIT Bo +(0 2 3 =DNC B)/EX,L2,L3 a edit and branch acc to type C15] L2:C+eB 0 C#(~24+ 11 ,pC)pC o +L4u a if variable,make matrix £16] bar:cecR Ba if function, canonize (17) Lu:D+1+(GPEEK 191 192), 25610PEEX 194 193 a last cursor pos in DEDIT C18] DBC11+D(1)-6xQPEEK 179 A subtract 6 if line numbers [13] Ne" it+4+/D[2 3] a calculate row in object [20] +(N&gt;1tp@)/L¥ a if out of bounds, exit [21] E+! A_ABCDEFGHI JKLMNOPQRSTUVHXYZ0%23456789' a char candidates [22] EE, 'abcdefghijkimnopgrstuvwxyza' a for APL name (23) Fec{W;] ¢ G+FeE a produce row, and bit vector of char candidates [24} K+(9=0NG B)a~(F(iJ]=!'a')vi:te1t(~G)/F a nonlabel,noncomment rows in fn [25] G+(Xp0),G a allow for indentation of nonlabel,noncomment fun rows [26] H+Kt (Oa\GD(LI 4G), Lea\("14+DE1] 4G a find name string (27) AcH/F 0 +(QcpH)/EX a if no name, exit [28] A NED Ha else recursive edit session [29] OINBUF{~1+D[3 2 1])/ 421 420 389 @ buffer cursor moves [30] ahi a return to 'old' edit session C31] EX: a exit</p>
-<p>Some Usage Notes: + NED is recursive; you can follow a whole chain of functioncalls from top to bottom, then return to the top again.</p>
-<p>+ In the absence of programmable function keys in DEDI, NED operation is controlled by wherethe user puts the cursor.If there is a character underthe cursorat exit, this character and the adjacent characters will be interpreted as a valid APL name, and a new (EDIT session on this namewill be invoked.If there is no character underthe cursorat exit, you will returnto the calling environment. This protocol may take some getting used to.</p>
-<p>+ You can use NEDto build a system from scratch.Afterfilling your main function with references to subfunctions, just place the cursor on any one of them,press ctrl-E andstart codingit. No need to memorize a plethora of names- andit saves typing too!</p>
-<p>117</p>
-<p>VECTOR Vol.7 No.4</p>
-<p>+ Screenline 25 is used to line up the namesthat are passed to NED. Think of this as OST raveled,if you will.</p>
-<p>+ The inputbuffer (used by JINBUF) does not normally hold more than 256 characters. This could be a problem if you tend to write functions exceeding 200 lines or so. On the other hand,if you write such huge functions, this may well be the least of your problems...</p>
-<p>- NED operates on functions and text matrices alike.</p>
-<p>+ Peeks and pokes are used as indicated in documentation pertaining to the somewhatobsolete version 7.1 of APL*PLUS/PC. You might want to check their applicability to the version you have got.</p>
-<p>At Evestic, we have compiled a library of utilities related to the STSC APL*PLUS/PC product. The focus is on novel ideas and items otherwise hard to come by. There is guaranteed to be no assembler or locked code, just short stand- alone APL functions. Please drop a line to the following address, if you want more information on this.</p>
-<p>Evestic AB, Attn: Olle Evero Frejgatan 6/B-133 114 79 Stockholm SWEDEN</p>
-<p>Ed: This is a super idea, and in most cases it works very well, however there is one interesting snag:ifany lines in the edit stack are wrapped by QEDIT,itfails to return to the right place! This is a particular problem if you write functions with lots of local variables, and hence long headerlines.</p>
-<p>Resolution of thislittle dilemmais left as an exercise for Vector readers ... answers on the back of a postcard please in time for 8.1, and we will print the best in the conference special. Thanks.</p>
-<p>118</p>
-</details>
+However, do not fear, rescue is at hand... I give you (drum roll, please): `NED`, the Nesting Editor! `NED` is a simple cover to the STSC `⎕EDIT` command, that will help you explore and maintain an application in a natural, ‘nested’ way.
+
+Picture yourself using `⎕EDIT` to browse through the main function of a system, called `MAINMENU`. Suddenly (in the middle of line 13, say), you stop dead in your tracks. Before you is a reference to another function `FOO44`. Of course, you need to know what it contains.
+
+Normally, you would have to exit the editor and start another editing session on `FOO44` to find out. But since you are using `NED`, you just place the cursor over `FOO44` and press ctrl-E (or ctrl-Q). This takes you immediately into `⎕EDIT` with `FOO44`. After finishing browsing `FOO44`, simply place the cursor on an empty space in the function and press ctrl-E once more. This returns you to `MAINMENU`, at the exact spot where you left (line 13, remember?).
+
+Well, there you have the whole idea: navigating the code structure of an application in a fashion similar to the application itself. Here follows the APL:
+
+```apl
+    ∇ A NED B;C;D;E;F;G;H;K;N;⎕ELX;⎕WINDOW
+
+[1]     ⍝----------------------------------------------------------------
+[2]     ⍝  Nesting Editor for APL objects. Example call: NED 'MAINMENU'
+[3]     ⍝  A = ambivalent argument, unassigned at invocation
+[4]     ⍝  B = valid APL object name
+[5]     ⍝  ⎕IO assumed to be 1                     Olle Evero, Evestic AB
+[6]     ⍝----------------------------------------------------------------
+
+[7]      ⎕ELX←'⎕SOUND 140 200⋄→LX' ⍝      beep and exit at error
+[8]      ⎕WINDOW← 0 0 24 80 ⍝             set window
+[9]      →(2=⎕NC 'A')/L0 ⍝                skip init status string if A exists
+[10]     A←B ⋄ →L1 ⍝                      init status string, skip append
+[11]  L0:A←B,' ',A ⍝                      append status string if A assigned
+[12]  L1: 24 0 1 80 ⎕WPUT 80↑A ⍝          put status string onto status line
+[13]     →(0≠⎕NC B)/L15 ⋄ ⎕INBUF 262 70 ,¯1+⎕AV⍳B ⍝ new object changed to fn
+[14] L15:⎕EDIT B ⋄ →(0 2 3 =⎕NC B)/LX,L2,L3 ⍝ edit and branch acc to type
+[15]  L2:C←⍎B ⋄ C←(¯2↑ 1 1 ,⍴C)⍴C ⋄ →L4 ⍝      if variable,make matrix
+[16]  L3:C←⎕CR B ⍝                             if function,canonize
+[17]  L4:D←1+(⎕PEEK 191 192),256⊥⎕PEEK 194 193 ⍝ last cursor pos in ⎕EDIT
+[18]     D[1]←D[1]-6×⎕PEEK 179 ⍝                   subtract 6 if line numbers
+[19]     N←¯1++/D[2 3] ⍝                           calculate row in object
+[20]     →(N>1↑⍴C)/LX ⍝                            if out of bounds, exit
+[21]     E←'∆_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789' ⍝ char candidates
+[22]     E←E,'abcdefghijklmnopqrstuvwxyz⍙' ⍝          for APL name
+[23]     F←C[N;] ⋄ G←F∊E ⍝  produce row, and bit vector of char candidates
+[24]     K←(3=⎕NC B)∧~(F[1]='⍝')∨':'=1↑(~G)/F ⍝ nonlabel,noncomment rows in fn
+[25]     G←(K⍴0),G ⍝ allow for indentation of nonlabel,noncomment fun rows
+[26]     H←K↓(⌽∧\⌽D[1]↑G),1↓∧\(¯1+D[1])↓G ⍝ find name string
+[27]     H←H/F ⋄ →(0∊⍴H)/LX ⍝               if no name, exit
+[28]     A NED H ⍝                          else recursive edit session
+[29]     ⎕INBUF(¯1+D[3 2 1])/ 421 420 389 ⍝ buffer cursor moves
+[30]     →L1 ⍝                              return to 'old' edit session
+[31]  LX: ⍝                                 exit
+    ∇
+```
+
+## Some Usage Notes:
+
+- `NED` is recursive; you can follow a whole chain of function calls from top to bottom, then return to the top again.
+- In the absence of programmable function keys in `⎕EDIT`, `NED` operation is controlled by where the user puts the cursor. If there is a character under the cursor at exit, this character and the adjacent characters will be interpreted as a valid APL name, and a new `⎕EDIT` session on this name will be invoked. If there is no character under the cursor at exit, you will return to the calling environment. This protocol may take some getting used to.
+- You can use `NED` to build a system from scratch. After filling your main function with references to subfunctions, just place the cursor on any one of them, press ctrl-E and start coding it. No need to memorize a plethora of names - and it saves typing too!
+- Screen line 25 is used to line up the names that are passed to `NED`. Think of this as `⎕SI` raveled, if you will.
+- The input buffer (used by `⎕INBUF`) does not normally hold more than 256 characters. This could be a problem if you tend to write functions exceeding 200 lines or so. On the other hand, if you write such huge functions, this may well be the least of your problems...
+- `NED` operates on functions and text matrices alike.
+- Peeks and pokes are used as indicated in documentation pertaining to the somewhat obsolete version 7.1 of APL\*PLUS/PC. You might want to check their applicability to the version you have got.
+
+At Evestic, we have compiled a library of utilities related to the STSC APL\*PLUS/PC product. The focus is on novel ideas and items otherwise hard to come by. There is guaranteed to be no assembler or locked code, just short stand-alone APL functions. Please drop a line to the following address, if you want more information on this.
+
+> Evestic AB, Attn: Olle Evero<br>
+> Frejgatan 6/B-133<br>
+> 114 79 Stockholm<br>
+> SWEDEN
+
+---
+
+*Ed: This is a super idea, and in most cases it works very well, however there is one interesting snag: if any lines in the edit stack are wrapped by* `⎕EDIT`*, it fails to return to the right place! This is a particular problem if you write functions with lots of local variables, and hence long header lines.*
+
+*Resolution of this little dilemma is left as an exercise for Vector readers ... answers on the back of a postcard please in time for 8.1, and we will print the best in the conference special. Thanks.*

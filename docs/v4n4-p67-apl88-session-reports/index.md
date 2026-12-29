@@ -10,7 +10,7 @@ tags:
 - conference reports
 queries:
 - Reports on individual APL 88 sessions by the Vector reporters (Camacho, Adrian Smith; see the section introduction, v4n4-p55). The bylines name the speakers (“by Warren Julian”), not the writers of the reports. Grouped into one file in print order.
-- Photographs of speakers are described, not reproduced.
+- The photographs of speakers are kept as greyscale images.
 - 'Crystallography: +\8⍴1 is 1…8 (balls per row), +\+\8⍴1 the triangular numbers (per plane), +\+\+\8⍴1 the tetrahedral numbers, as described.'
 - Iverson’s closing paper is said to be printed in full in Vector; the Vector reporter promises a fuller account of MacIntyre’s talk in 5.2.
 - 'Slips transcribed as printed: “There conclusion”, “keenness do specify”, “a lot off effort negotiating about about”, “crytallography”, “represention”, “STSC on the the hand”, “a lots of mainframe APL2 sites”, “possible as a serious”, “remarkable fast”, “extroadinary”, “different subjects attract subjects of differing ability” (for students).'
@@ -30,7 +30,9 @@ Dr Julian generously made the University of Sydney School of Architecture availa
 
 Dr Julian recounted how, in the High and Far Off Fifties, the then Professor of Physics raised the $50,000 (estimated) and the $75,000 (actual) needed to buy the new-fangled machine from Illinois. The authors believe that it is his name that is now carved in stone under the eaves of the Physics School in the august company of Newton, Einstein and other luminaries.
 
-*[Photograph.]* Warren Julian
+![Portrait of Warren Julian](warren-julian.jpg)
+
+**Warren Julian**
 
 In 1964 those original, precious 1024 words were replaced with the help of some Texan money by a KDF9 and 4096 words and ALGOL. In due course IBM got a foot in the door and by 1967 there was a 7040 and FORTRAN on cards. In the School of Architecture APL was introduced to economise on programmers but in the Computer Science Department it is still, as so often, a novelty with which few students are involved.
 
@@ -75,7 +77,9 @@ The man whose life is discussed is John Horton Conway. ‘Life’ is the game wi
 
 Donald McIntyre’s version manages to be both concise and easy to understand. Some are impenetrable. Only those with some interesting lesson for us were shown.
 
-*[Photograph.]* Eugene McDonnell
+![Portrait of Eugene McDonnell](eugene-mcdonnell.jpg)
+
+**Eugene McDonnell**
 
 Defining globals as ‘nasty’ and exhaustive testing of all possibilities as ‘brutish’, the author worked his way through a series of shorter and shorter LIFE programs ending with one only nine tokens long, which is certainly short (only twelve characters plus the function name and colon). The global is a vector of nested arrays each three by three. The point of the exercise was to show the importance of the new operators in APL. The nine-token solution uses both ‘cut’ and ‘rank’.
 
@@ -92,7 +96,9 @@ Each soldier can only communicate with his immediate neighbours. Plainly if all 
 
 For example the message one way could be the count of the position of each soldier/automaton in the line, which could be stored by each of them and then used on receipt of the return message to begin a count down, one count per message time, to the firing time. This solution calls for many message types and rather complex automata – they must be able to count up to the length of the line among other things.
 
-*[Photograph.]* J Philip Benkard
+![Portrait of J Philip Benkard](philip-benkard.jpg)
+
+**J Philip Benkard**
 
 Phil Benkard presented a solution which works on unlimited length lines with twelve-state automata and a single message type described as a shoulder-tap. There are many interesting symmetries involved, not least that of the matrix used to determine the next state of each automaton from its current state and incoming messages. When the matrix is expressed as a nested array there is a large saving in space.
 
@@ -120,7 +126,9 @@ Ken Iverson gave the opening address, explaining that he would not repeat the cr
 
 Ken reminded us that when he began working with Adin Falkoff some years before implementation, APL was seen as a tool for developing and expressing thoughts.
 
-*[Photograph: three men seated.]* Ken Iverson, Curtis Jones and Eugene McDonnell
+![Photograph of three men seated in a row](past-of-apl.jpg)
+
+**Ken Iverson, Curtis Jones and Eugene McDonnell**
 
 Among the executives and administrators he mentioned A K Watson, who found resources for the work, John McPherson, who was a vice-president of IBM, and John Lawrence, the editor of the IBM Systems Journal through whose articles Larry Breed, R H Lathwell and Roger Moore were attracted to the project. Among secretaries and operators Colleen Conway was mentioned. The first conference organiser was Garth
 Foster and the first course organiser was Al Rose who led on to teachers such as Linda Alvord. In Europe Reyner Cokeham and Yves Le Borgne, who attended the first course outside IBM which was at NASA, Per Gjerlov, Gustav Tollet and Timo Seppala were mentioned. Ken ended by quoting Fred Brooks, his co-author of “Automatic Data Processing”, who after spending some time in Australia said that the book “A Programming Language” was better known here than in the USA.
@@ -131,13 +139,21 @@ Dick Bowman, for the British APL Association, said that the Association had been
 
 Kyosuke Saigusa said that in Japan there were two groups. One is the APL Association, founded in 1977, which publishes an APL Journal, has 120 members and Ken Iverson as Hon. Chairman; it is rather academic.
 
-*[Photograph.]* Kyosuke Saigusa
+![Portrait of Kyosuke Saigusa](kyosuke-saigusa.jpg)
+
+**Kyosuke Saigusa**
 
 The other is the APL Club sponsored by IBM as part of its marketing program and with 200 companies, mainly users of IBM machines, as its members. It too has a magazine, called APL-Club. As IBM seems to be losing interest in APL, now would be a good time for the groups to amalgamate and consolidate their resources.
 
 Marilyn Pritchard explained how the rules of the ACM had to be changed, with Alan Perlis’ help to allow the formation of Sigplan Technical Committee on APL or STAPL. She asked us to attend the SigAPL plenary later that afternoon if we wanted to know more about its current state; at present it is losing members at the rate of 100 a year and is spending more than its income. It has 1600 members and $30,000 in the bank so eclipse isn’t imminent. Linda Alvord has taken on the job of recruitment and re-recruitment.
 
-*[Photographs.]* Marilyn Pritchard; Gitte Christensen
+![Portrait of Marilyn Pritchard](marilyn-pritchard.jpg)
+
+**Marilyn Pritchard**
+
+![Portrait of Gitte Christensen](gitte-christensen.jpg)
+
+**Gitte Christensen**
 
 Gitte Christensen began APL in 1968 at a summer school taught by Iverson. By 1973, Denmark had five APL groups and the highest density of APL use in the world. In 1978 the APL subgroup of the Danish Data Processing Association was formed and it holds meetings and conferences and will host APL 90 in Copenhagen. The Danish APLers are working hard to get APL into schools and hope, with I-APL, to succeed. They are greatly increasing their emphasis on “ground level” APL and on helping people to use APL better.
 
@@ -171,7 +187,9 @@ This was for me (ACDS) one of the most enjoyable, and most frustrating, talks at
 
 The frustration arose from the fact that I have no chance at all to use the Sharp APL system in my day to day work! OK, I can play with their excellent public domain PC/APL, but I want this Rank thing, and I want it now!! Why did it make such an impact? I shall try to summarize as briefly as I can.
 
-*[Photograph.]* Bob Bernecky
+![Portrait of Bob Bernecky](bob-bernecky.jpg)
+
+**Bob Bernecky**
 
 The first major insight was to see that the principle of scalar extension could quite easily be applied to functions of higher natural rank. For example Domino applies naturally to rank-2 arrays; if it is given a rank-3 array it should simply apply itself to each rank-2 subarray, and re-assemble (laminate) the results into a set of planes. For some functions, such as ravel, there is no natural rank, as it applies equally well to any array.
 
@@ -209,7 +227,9 @@ The final comment (in answer to a question) was that in a single user system, th
 
 The purpose of this session was to bring out the differences in the various interpreters, and (more importantly) why they had been designed that way in the first place. In general I felt that the speakers achieved this aim rather well, and that this was one of the more successful joint sessions of the conference.
 
-*[Photograph.]* James Wheeler
+![Portrait of James Wheeler](james-wheeler.jpg)
+
+**James Wheeler**
 
 ### James Wheeler (STSC and APL\*PLUS)
 
@@ -232,7 +252,13 @@ Some of IBM’s objectives for APL2 were:
 
 Jim suggested that the attitude of IBM to APL is continually changing; just at the moment they have found that APL sells machines. “That is why I’m taking a year in marketing!”
 
-*[Photographs.]* Jim Brown; Paul Chapman
+![Portrait of Jim Brown](jim-brown.jpg)
+
+**Jim Brown**
+
+![Portrait of Paul Chapman](paul-chapman.jpg)
+
+**Paul Chapman**
 
 ### Paul Chapman (Himself and I-APL)
 
@@ -245,21 +271,29 @@ I-APL is portable and small; it will run on the sorts of machines you find all o
 
 David Ziemann was in the chair and asked each member of the panel to make a preliminary statement about his objectives for his interpreter and his criteria for selection of extensions.
 
-*[Photograph.]* David Ziemann and James Wheeler
+![Photograph of a man seated at a microphone, another standing beside him](ziemann-wheeler.jpg)
+
+**David Ziemann and James Wheeler**
 
 James Wheeler said that the ISO standard was OK for portable algorithms but not for portable applications. In order to be able to offer customers portable applications STSC had written their own internal standard. The extensions STSC had added were mainly to improve the power and ease of use for commercial programmers and the main route that they had chosen to take for non-structural enhancements was the quad function. The nested array enhancements were largely compatible with APL2. STSC were moving towards full compatibility with APL2.
 
-*[Photograph.]* Eugene McDonnell, Martin Gfeller, Philip Benkard and Paul Chapman
+![Photograph of four panellists at a table](panel.jpg)
+
+**Eugene McDonnell, Martin Gfeller, Philip Benkard and Paul Chapman**
 
 Bob Bernecky said that Sharp APL was ISO and ANSI compatible. Extensions to the notation were to improve its value as a tool of thought, for example the ‘cut’ operator. Sharp’s main effort was put into changes which would bring benefits to their customers. Some of these were concerned with improvement of performance and with facilities for measuring performance and making faster ways of doing things accessible. Recent additions have been the line timer and provision for hybrid machine-code/APL functions. A second area of improvement is in the size of system that can be handled – to some of their customers a system with a thousand users on line at a time is small! Eugene McDonnell interpolated that Sharp also wish to include some of the good things from APL2.
 
-*[Photograph.]* Jim Brown and David Ziemann
+![Photograph of a man speaking beside an overhead projector, another seated at the right](brown-ziemann.jpg)
+
+**Jim Brown and David Ziemann**
 
 So Jim Brown began by saying that he would like to include some of the good things in Dictionary APL, such as ‘rank’. He spoke about the advantages of using PC implementations as front-end systems to the mainframe; programming development could be carried on without causing delays to mainframe work (or being delayed by it). He spoke of extending the number of uses for which APL2 was seen as a suitable language. For example there was to be a conference next August on AI and APL at Syracuse, where he would like to see us all. There are plenty of places where the current picture of APL2 is not complete and he is also exploring these, for example what would a nested left argument to ‘reshape’ do? The other area of possible expansion is arrays of functions about which there have been several papers at APL conferences.
 
 Paul Chapman said that he was the only author of an ISO conforming APL interpreter who had used the ISO draft standard as his blueprint. He believed that I-APL was the only APL which could pass all the conformance tests. I-APL had to be conforming because it was intended for use in schools who would find an international standard product much more acceptable and might be reluctant to endorse any particular vendor’s product by adopting it for educational use.
 
-*[Photograph.]* Paul Chapman
+![Portrait of Paul Chapman](paul-chapman-panel.jpg)
+
+**Paul Chapman**
 
 The enhancements to the standard he had included were therefore few and only those which were common and very likely to be agreed as part of the core of the next standard such as replicate and monadic grade of character vectors.
 
@@ -299,7 +333,9 @@ Professor Julian has a long-standing interest in daylight and artificial lightin
 
 He was disappointed that so few people were interested in specifying their own systems. The work on shadows grew out of his keenness do specify new work and his interest in lighting. The effect of a building on the microclimate of adjacent land is complex.
 
-*[Photograph.]* Warren Julian
+![Portrait of Warren Julian](warren-julian-shadows.jpg)
+
+**Warren Julian**
 
 In Sydney there are many new tall buildings each of which adds a new pattern of shade. The effect at different times of day and year all may be important when it comes to planning laws and appeals from neighbouring landowners. It is worth a lot off effort negotiating about about exact position, shape and size to avoid legal processes.
 
@@ -330,7 +366,9 @@ This was very much a home-grown affair. The IBM and STSC stands were the main ve
 
 From the general APL community point of view, the two most interesting stands were placed handily opposite one another: IBM running APL2/PC on a PS/2 Model-60; STSC running APL\*PLUS/386 on a PS/2 Model-80.
 
-*[Photograph: two men at the APL2 stand.]* David Selby with Paul Chapman
+![Photograph of two men at the APL2 stand, one holding a portable computer](apl2-stand.jpg)
+
+**David Selby with Paul Chapman**
 
 The IBM offering may never see the light of day as a commercial product, so this was a fascinating chance to get in and ‘have a go’. STSC on the the hand are committed to a mid-88 launch of the 386 product, so this was really a preview, rather than a once in a lifetime opportunity.
 

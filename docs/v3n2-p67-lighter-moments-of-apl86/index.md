@@ -14,7 +14,7 @@ tags:
 queries:
 - 'The ode is printed in two columns per page; the stanzas are read down the left column then the right, the order the story requires. The closing quotation marks follow the print: the old man’s tale runs from “Very well” to “encourage the mind.”, where the print has an opening quotation mark only at “International meetings” and none to close the stanza before it; transcribed as printed.'
 - 'Puns and slips as printed: “a dual” (duel, and the dual operator), “Jim Brown2”, “Bob McLaughing”, “roquet … croquet”.'
-- Two photographs at the foot of p.68 (by permission of Ed Cherlin, Editor APL News) are described, with their captions.
+- Two photographs at the foot of p.68 (by permission of Ed Cherlin, Editor APL News) are kept as greyscale images, with their captions.
 status: transcribed
 issue_tab: n2-october-1986
 ---
@@ -139,6 +139,12 @@ Put his feet up and quietly slept.
 
 The Old Goat!
 
-*[Photographs: two tables of delegates playing a quiz.]* The ‘IPSA’ team are deep in thought as David Ziemann tries a tough APL question on them. A tough problem for the ‘STSC’ team.
+![Photograph of a team seated round a table, others standing behind](ipsa-team.jpg)
+
+*The ‘IPSA’ team are deep in thought as David Ziemann tries a tough APL question on them.*
+
+![Photograph of two men conferring across a table, others standing behind](stsc-team.jpg)
+
+*A tough problem for the ‘STSC’ team.*
 
 *‘Photographs by permission of Ed Cherlin, Editor APL News’*

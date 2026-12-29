@@ -13,7 +13,7 @@ tags:
 - data and files
 queries:
 - 'Printed heading “A Tale of Two File Systems: Myriade (for APL*PLUS/PC) and AFM (for APL2/PC)”, reviewed by Adrian Smith.'
-- The photograph of Ken Iverson with Arthur Whitney on the following page (p.56, “photographed by Rob Hodgkinson at APL89”) is not part of the review and is not transcribed.
+- The photograph of Ken Iverson with Arthur Whitney on the following page (p.56, “photographed by Rob Hodgkinson at APL89”) is not part of the review; it is kept as a greyscale image, at the end.
 - 'Slip transcribed as printed: “adminstrative”.'
 status: transcribed
 issue_tab: n3-january-1990
@@ -113,3 +113,11 @@ AFM provides a basic service for APL2/PC, just as it does for VS APL on the main
 AFM/PC works with DOS 3.1 or later, and with APL2/PC 1.0 (or later) in either 16-bit or 32-bit modes. It is priced at $175 with volume discounts available. For more details, contact Stella Chamberlain on (404) 992-8400, or write to Interprocess Systems.
 
 Myriade requires DOS 3.0 or later (performance is claimed to be much better under DOS 4.0) and APL\*PLUS/PC 7.0 or higher. MFM Version 1.0 for APL\*PLUS/PC sells for 375 CAN$ from: Myriade, (418) 658-1275, Canada.
+
+---
+
+**Ken Iverson with Arthur Whitney**
+
+![Photograph of Ken Iverson and Arthur Whitney, smiling](iverson-whitney.jpg)
+
+**photographed by Rob Hodgkinson at APL89**

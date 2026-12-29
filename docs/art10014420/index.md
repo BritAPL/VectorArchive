@@ -12,7 +12,7 @@ review: draft
 tags:
 - APL community
 queries:
-- Two letters. The photograph of the Universidad Autonoma de Madrid that follows on p.10 belongs to the conference notice and is left out.
+- Two letters. The photograph of the Universidad Autonoma de Madrid that follows on p.10 belongs to the conference notice (unindexed/v18n2-p11-conference-site-and-call-for-papers.md); it is kept here, below the letters, as printed.
 - In Day’s comments `⍙A` is printed as a delta with an underbar; the second comment line begins `2⍝`; kept as printed.
 status: transcribed
 issue_tab: n2-october-2001
@@ -62,3 +62,7 @@ My introductory comments state:
 ```
 
 I recall that the late Gérard Langlet also wrote in Vector about the puzzle.
+
+![Photograph of a modern brick building, two people crossing the road in front](madrid.jpg)
+
+**Universidad Autonoma de Madrid**

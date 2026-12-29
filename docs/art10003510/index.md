@@ -16,7 +16,7 @@ queries:
 - The formulas are set in TeX, typeset by MathJax, following the printed layout (integral limits above and below, built-up fractions where the typescript builds them up); ≑ is kept as printed. APL names and variables (X←A,B,N, ∆INTERR …) stay in italics as typed.
 - Labels in NUMINT ([4], [5], [9], [11], [13], [17]) are printed with their first letter underscored (an APL-font convention); transcribed without the underscore.
 - 'Checks, by recomputation: all normal results (0.0586, 0.475, 0.3413 0.1359 0.0214, 0.8413447 … 0.9999683, the tail values (2)); the t(5), chi-squared(12), exponential and F(6,10) results; and NORMTAIL, run as transcribed, reproduces 7.793E¯45 6.388E¯58 9.741E¯73, 0.8413451 0.9772489 0.9986502 0.9999683 and 0.975 0.5 0.005 (art10003500). The BETAPDF result is printed 0.39577 (clear at 900 dpi); the Beta(325,577) integral over (.36,.38) is 0.39557. Printed so.'
-- A photograph captioned “Professor Hawkes” on p.121 is not reproduced.
+- A photograph captioned “Professor Hawkes” on p.121 is kept as a greyscale image, at the end.
 - 'Slips transcribed as printed: “evalutes”, “LAMDA”.'
 status: transcribed
 issue_tab: n2-october-1984
@@ -286,3 +286,7 @@ H. E. SOPER (1921), *Tracts for computers No. VII*, Cambridge University Press.
 [10]   R←(T×R)+(1-T)×(1-R)
     ∇
 ```
+
+![Portrait of Professor Hawkes](professor-hawkes.jpg)
+
+*Professor Hawkes*

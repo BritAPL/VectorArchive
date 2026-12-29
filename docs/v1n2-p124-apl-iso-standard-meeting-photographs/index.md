@@ -10,7 +10,7 @@ tags:
 - standards
 - APL community
 queries:
-- A page of three photographs with captions. The photographs (half-tones of people and a building) are described, not reproduced; an editor may wish to crop them from the scan.
+- A page of three photographs with captions. The photographs are kept as greyscale images.
 - The flip chart in the first photograph reads “Current def’n”, then `∇F`, `[1] ⎕←⎕EX'F'`, `∇`.
 - 'Slip transcribed as printed: “thats”.'
 status: transcribed
@@ -22,12 +22,12 @@ issue_tab: n2-october-1984
 
 “Your two minutes is up, Mr. Morrow.” Raymond Tisserand, the convenor of the ISO meeting and Alex Morrow, the editor of the standard, consider a tricky problem.
 
-*[Photograph: three men beside a flip chart headed “Current def’n”, showing a one-line function F whose line [1] is `⎕←⎕EX'F'`.]*
+![Photograph of three men beside a flip chart headed “Current def’n”, showing a one-line function F whose line 1 is ⎕←⎕EX'F'](tricky-problem.jpg)
 
 The location of the standards meeting.
 
-*[Photograph: an office building, with a car in front bearing the number plate APL-956.]*
+![Photograph of an office building, with a car in front bearing the number plate APL-956](location.jpg)
 
 “…and thats the last time you suggest we put )RUN into the standard.”
 
-*[Photograph: two men at a desk.]*
+![Photograph of a man seated at a desk, turned towards another standing beside it](last-time.jpg)

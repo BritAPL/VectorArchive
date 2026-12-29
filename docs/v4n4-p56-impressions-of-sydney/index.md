@@ -11,7 +11,7 @@ review: draft
 tags:
 - conference reports
 queries:
-- The photograph is described, not reproduced.
+- The photograph is kept as a greyscale image.
 status: transcribed
 issue_tab: n4-april-1988
 ---
@@ -24,7 +24,9 @@ by John Sullivan
 
 Sydney is very much a mixture of styles. On first sight it appears very British: cars drive on the left, Sydneysiders can spell, they play cricket, some of the place names are very familiar, and there’s a very good public transport system; but then you gradually notice the American influence: words-only road signs, traffic lights go straight from red to green, etc.; and then there’s the bits that fit nowhere: most pubs shut at 8 p.m. on Sunday, the people are very friendly, and it’s safe for anybody to walk alone through the park at night. All-in-all, Sydney is a very attractive place. I like Sydney.
 
-*[Photograph: parkland with large trees, the city’s towers behind.]* View of Sydney from Victoria Park (Between the School of Architecture and the Plenary Lecture Theatre)
+![Photograph of parkland with large trees, the city’s towers behind](victoria-park.jpg)
+
+**View of Sydney from Victoria Park (Between the School of Architecture and the Plenary Lecture Theatre)**
 
 I went to Sydney for the APL conference, but it seemed such a waste to go all that way and not immerse myself in the culture and surroundings. I say ‘culture’ and I mean ‘culture’ because, contrary to what we are led to believe by the media, Australia does have a flourishing culture, both of European origins and its own. On the day after I arrived there was a free classical concert in the Domain (a large park in the centre of Sydney) which was so oversubscribed that it was impossible to find anywhere decent to sit within reasonable hearing distance of the orchestra. At the other end of the scale, after the Conference had finished I decided to go to hear the ‘Magic Flute’ at the Sydney Opera House, and this was absolutely delightful. I was also impressed by the excellent air-conditioning they have in the Opera House, it was completely silent!
 

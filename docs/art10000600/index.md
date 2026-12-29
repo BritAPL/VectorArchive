@@ -13,7 +13,7 @@ tags:
 - applications
 - APL community
 queries:
-- 'Printed heading “Panel: APL as an Entrepreneurial Tool”, under the APL91 report for Wednesday 7 August. The photographs that follow (“A quick change - Erkki Juvanen preparing to advertise APL92”) are not part of the report and are not reproduced.'
+- 'Printed heading “Panel: APL as an Entrepreneurial Tool”, under the APL91 report for Wednesday 7 August. The photographs that follow (“A quick change - Erkki Juvanen preparing to advertise APL92”) are not part of the report; they are kept as greyscale images, at the end.'
 status: transcribed
 issue_tab: n2-october-1991
 ---
@@ -49,3 +49,11 @@ Is there a problem maintaining up to date code? Georges Brigham said that it was
 What about run time licences? Donald Pittenger finds this a problem as APL\*PLUS PC will only sell run time licences at $100 each, and there is no VGA for APL2/PC where run times are free. (James Wheeler of STSC said there would be an announcement about run time pricing at their product forum, at which it transpired that a one-time payment could be made.)
 
 Does low cost make a product look cheap? Donald Pittenger said that budgets were often important and that companies looked for cheaper solutions. Adam Osborne said that the linking of low cost to low quality was a myth.
+
+---
+
+![Photograph of a shirtless man seen from behind, helped by another](quick-change-1.jpg)
+
+![Photograph of the same man, smiling, in an APL92 T-shirt](quick-change-2.jpg)
+
+**A quick change - Erkki Juvanen preparing to advertise APL92**

@@ -13,7 +13,7 @@ tags:
 - implementations
 - APL community
 queries:
-- Two pieces printed under one event, set as H2 sections. The photographs (half-tones of the exhibition) are described, not reproduced.
+- Two pieces printed under one event, set as H2 sections. The photographs are kept as greyscale images.
 - 'The caption ends “1 0 1\APL[2 1]”, an APL joke: `1 0 1\''PA''` gives `P A`, two of the three letters; printed so.'
 - 'Slips transcribed as printed: “Somes APL people”, “Panos Anagnostopolus”.'
 status: transcribed
@@ -25,11 +25,23 @@ issue_tab: n3-january-1985
 
 ## Photographs
 
-*[Photograph: Richard Nabavi at the MicroAPL stand.]* Richard Nabavi minding his QLs.
+![Photograph of the MicroAPL stand, with visitors reading leaflets](microapl.jpg)
 
-*[Photograph: three men at the APL People stand.]* Somes APL people (two out of three anyway). Tim Perry and David Alis on station. 1 0 1\APL[2 1]
+Richard Nabavi minding his QLs.
 
-*[Four photographs: the I.P. Sharp stand, delegates over coffee in the foyer, a bookstall, and the E&S Associates stand.]* As the afternoon wears on, delegates take their chance to buttonhole the exhibitors, to visit the bookstall, and to enjoy a quiet cup of coffee in the foyer.
+![Photograph of three men at the APL People stand](apl-people.jpg)
+
+Somes APL people (two out of three anyway). Tim Perry and David Alis on station. 1 0 1\APL[2 1]
+
+![Photograph of two men at a keyboard on the I.P. Sharp stand](ip-sharp.jpg)
+
+![Photograph of three delegates talking in the foyer](foyer.jpg)
+
+![Photograph of a man standing behind a table of publications](bookstall.jpg)
+
+![Photograph of two people at a computer on the E&S Associates stand](es-associates.jpg)
+
+As the afternoon wears on, delegates take their chance to buttonhole the exhibitors, to visit the bookstall, and to enjoy a quiet cup of coffee in the foyer.
 
 ## What’s New for 1985?
 

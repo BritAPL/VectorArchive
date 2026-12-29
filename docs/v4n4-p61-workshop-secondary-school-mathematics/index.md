@@ -15,7 +15,7 @@ queries:
 - Adrian Smith’s notes on the APL 88 Education Day talks.
 - The dates of symbols are printed “(+ - around 1489, = in 1557, |A| in 1841, and ∧ in 1933)”; the last glyph is small, read as ∧.
 - 'Slips transcribed as printed: “synchopated”, “Makato Kikkawa” (Makoto in Camacho’s report), “distributers”.'
-- Photographs are described, not reproduced; the Education VECTOR article on APL in a Japanese high school (p.21) is in the front section, not transcribed here.
+- The photographs are kept as greyscale images; the Education VECTOR article on APL in a Japanese high school (p.21) is in the front section, not transcribed here.
 status: transcribed
 issue_tab: n4-april-1988
 ---
@@ -64,11 +64,15 @@ These are things which must be tackled not only by the APL professionals, but by
 
 This was the fun part of the day! 20+ teachers were grouped around 8 IBM PC’s, and let loose on I-APL. At the end of the session, the copy of I-APL (complete with full documentation) was theirs to keep.
 
-*[Photograph: a group around a PC.]* Peter Petocz explaining a point
+![Photograph of a man leaning over a group at a PC](peter-petocz.jpg)
+
+**Peter Petocz explaining a point**
 
 They were helped and supported by 8 willing volunteers, who just about managed to keep their collective hands off the keyboards for the duration of the session! It was (as usual) quite hard to credit just how fast the teachers took to the systems, and indeed how little of a barrier the keyboard was. In fact by the end of the morning I was just about convinced that I-APL have got it right in going for their unique visual mapping, rather than adopting some variant of the ‘standard’ VS APL layout.
 
-*[Photograph: teachers at a PC, two helpers standing behind.]* Education Workshop Helpers: Ian Shannon and Rob Hodgkinson standing
+![Photograph of teachers at a PC, two helpers standing behind](helpers.jpg)
+
+**Education Workshop Helpers: Ian Shannon and Rob Hodgkinson standing**
 
 We broke for lunch (dragging away reluctant pupils and masters alike) and resumed with Makato Kikkawa’s splendid account of APL in a Japanese high school. As this is documented in the Education VECTOR (page 21), I shall say no more here, except to record the warm enthusiasm with which it was received. A further hour’s practice passed quickly, before we returned to the lecture theatre for Ken Iverson’s talk.
 
@@ -78,7 +82,9 @@ Ken has been using APL in teaching since his days as a junior faculty member (in
 
 In particular, the formal description of the IBM/360 (in APL) was a marvellous tool for teaching, and was indeed used for debugging the real thing! Finally in 1981 Ken was able to set up ‘a glorious week’ with 15 APL terminals and 30 maths professors. He was already moving away from computer science towards mathematics, and when he retired in 1987 he chose to devote all his time to the use of APL in maths and related subjects.
 
-*[Photograph: Ken Iverson in conversation.]* Ken Iverson with a Visitor to the Education Workshop
+![Photograph of Ken Iverson in conversation](ken-iverson.jpg)
+
+**Ken Iverson with a Visitor to the Education Workshop**
 
 In the Province of Ontario, APL was apparently given a head-start when ‘somebody sneaked it in’ to the standard offering of 5 languages on the schools micro. Are any schools using it? “Not as far as I could find out”. Clearly, easy availability of an APL system is necessary, but is by no means a sufficient condition for success. I-APL be warned!! The distributers of computer equipment are primarily in contact with the people teaching computers, not the people teaching mathematics.
 

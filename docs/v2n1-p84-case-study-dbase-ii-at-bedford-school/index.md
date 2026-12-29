@@ -13,7 +13,7 @@ tags:
 - education
 queries:
 - 'Two headings: “CASE STUDY by Adrian Smith” (acknowledgements and author’s note, p.84, with a photograph of the school) and “DBASE-II at Bedford School by Adrian Smith” (p.85 on). Transcribed as one piece under the second title.'
-- The photograph of Bedford School on p.84 is described, not reproduced.
+- The photograph of Bedford School on p.84 is uncaptioned; it is kept as a greyscale image.
 - 'dBASE-II listing, p.87: the not-equal operator (dBASE #) is printed £, and the three comparisons with 11 are printed with a glyph like ≹ (probably <, as printed by the same UK print wheel). Both transcribed as printed.'
 - '“the ″500 programming course” (p.86): the currency sign is printed as ″; presumably £500. Transcribed as printed.'
 - “(VECTOR 1.4)” refers to Michael Carmichael’s paper in Vol.1 No.4.
@@ -40,7 +40,7 @@ Looking back, it seems to me that the ‘package’ approach was dead right for 
 
 Surely the conclusion is obvious. By all means let us use DBASE-II (or Datamaster or Delta or whatever) for the things they do best. What we need for APL is a standard set of well-documented reliable ‘windows’ into all the arcane and incomprehensible file formats used by the ‘top-10’ packages. Michael Carmichael’s paper (VECTOR 1.4) is a good start; if anyone else is beavering away along the same path maybe they would like to add to the collection. There are plenty more VECTORS to come!!
 
-*[Photograph: Bedford School, a large Victorian Gothic building with a spire, behind a lawn and a tree.]*
+![Photograph of Bedford School, a large Victorian Gothic building with a spire, behind a lawn and a tree](bedford-school.jpg)
 
 ## Introduction
 

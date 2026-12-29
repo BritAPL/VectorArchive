@@ -12,7 +12,7 @@ tags:
 - mathematics and statistics
 - competitions and puzzles
 queries:
-- The article is set throughout in the italic APL listing font; transcribed as ordinary text. The graph and the tower of powers in the PS are kept as images. The photographs below the article (a coffee break at APL91; Stanley Jordan at the opening concert) are fillers and are not reproduced.
+- The article is set throughout in the italic APL listing font; transcribed as ordinary text. The graph and the tower of powers in the PS are kept as images. The photographs below the article (a coffee break at APL91; Stanley Jordan at the opening concert) are fillers, kept as greyscale images.
 status: transcribed
 issue_tab: n2-october-1991
 ---
@@ -119,3 +119,13 @@ PS. These results are new to me. In APL they were easily explored and explained.
 ![1.3 raised to 1.3 raised to 1.3 raised to 1.3 … = 1.46958, written as a tower of exponents](fig2.png)
 
 instead of `1.46958=*/6⍴1.3`. Another confirmation of the power of APL as a tool of thought!
+
+---
+
+![Photograph of an empty courtyard with a sign reading “APL91 Coffee Break”](coffee-break.jpg)
+
+**(above) A quiet Coffee Break at APL91**
+
+![Photograph of Stanley Jordan on stage, playing a guitar mounted on a stand](stanley-jordan.jpg)
+
+**Stanley Jordan at the opening concert playing APL (right)**

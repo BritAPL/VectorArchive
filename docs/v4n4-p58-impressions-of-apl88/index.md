@@ -11,7 +11,7 @@ review: draft
 tags:
 - conference reports
 queries:
-- Photographs are described, not reproduced; captions as printed.
+- The photographs are kept as greyscale images; captions as printed.
 - 'The T-shirt sizes are given as APL phrases: ‘min over iota zero’ (⌊/⍳0, the largest number), ‘omega domino omega to the power zero’ (ω⌹ω*0), and ‘power max over iota zero’ (*⌈/⍳0, 0).'
 status: transcribed
 issue_tab: n4-april-1988
@@ -25,13 +25,17 @@ by Anthony Camacho
 
 APL 88 was held from 1-5 February 1988 in Sydney, Australia. Delegates were accommodated in three students’ halls: International House, Wesley College and St. Andrews College. Ordinary sessions were held in three lecture theatres in the Wilkinson building of the School of Architecture. Plenary sessions were held in the Stephen Roberts lecture theatre, five minutes’ walk across Victoria Park.
 
-*[Photograph: two delegates beneath a banner reading “Welcome to APL 88”.]* The Entrance to the School of Architecture
+![Photograph of two delegates beneath a banner reading “Welcome to APL 88”](entrance.jpg)
+
+**The Entrance to the School of Architecture**
 
 The Wilkinson building is modern and the lecture theatres are smart, comfortable and air-conditioned. (February in Australia is the equivalent of August in the northern hemisphere and Sydney is about the same distance from the equator as Morocco. It was hot. It rains quite often so the grass stays green and the parks beautiful.) There is also a large lobby where tea, coffee and orange juice were served, and a large open space for the exhibition and hospitality suites. The software exchange, with several PCs, was set up in a room off the lobby.
 
 There were 46 presentations of submitted papers, four panels, two plenary panels, a plenary for SigAPL, a special invited plenary on crystallography, and opening and closing plenaries. The day before the conference there was an Education Day. Over thirty Australian secondary teachers turned up and were addressed by Ken Iverson, Howard Peelle, a teacher from a Japanese school, Makoto Kikkawa, and the I-APL team introducing the hands-on sessions. Each teacher went away with “An APL Tutorial”, “An Encyclopedia of APL” and, if they had access to a PC, I-APL/PC and its instruction manual. The hands-on sessions were held in the Madsen building by courtesy of Professor Ken Sinclair.
 
-*[Photograph: delegates in tiered seats.]* Joey Tuttle, Eugene McDonnell, Rob Hodgkinson, Mel Chapman, John Sullivan, Donald MacIntyre, Howard Peelle, Dave Weintraub, George Cherlin. Part of the Audience at a Plenary Session
+![Photograph of delegates in tiered seats](plenary-audience.jpg)
+
+**Joey Tuttle, Eugene McDonnell, Rob Hodgkinson, Mel Chapman, John Sullivan, Donald MacIntyre, Howard Peelle, Dave Weintraub, George Cherlin. Part of the Audience at a Plenary Session**
 
 Below you will find short descriptions of some of the presentations in APL 88 proper. The papers themselves may be read in the proceedings – available from SigAPL. There are also longer reports of sessions not covered by printed papers. The selection depends on the VECTOR reporters’ choice of sessions to attend.
 

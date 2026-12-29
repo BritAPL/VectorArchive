@@ -12,7 +12,7 @@ tags:
 - conference reports
 - humour
 queries:
-- Byline printed “compiled by Dave Ziemann”. A photograph (by permission of Ed Cherlin, Editor APL News) is described with its caption.
+- Byline printed “compiled by Dave Ziemann”. A photograph (by permission of Ed Cherlin, Editor APL News) is kept as a greyscale image, with its caption.
 status: transcribed
 issue_tab: n2-october-1986
 ---
@@ -41,6 +41,8 @@ There follows a short collection of interesting quotes heard at APL86. My apolog
 
 “If this APL thing is so good why isn’t it in my car?” – Roy Sykes’s mother, as quoted by Roy in his closing speech.
 
-*[Photograph: Katy Webster holding up a card across a crowded table.]* Katy Webster poses Timo Seppala a tough question during a game of APL Trivia.
+![Photograph of a woman holding out a card across a crowded table](apl-trivia.jpg)
+
+*Katy Webster poses Timo Seppala a tough question during a game of APL Trivia.*
 
 *‘Photograph by permission of Ed Cherlin, Editor APL News’*

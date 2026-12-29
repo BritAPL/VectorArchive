@@ -12,7 +12,7 @@ tags:
 - APL community
 queries:
 - No byline is printed; the author is taken from the Contents line.
-- The lower half of printed 24 carries a cartoon clipped from The Guardian, Saturday February 27 1988 (a figure shouting “MATHS” through a megaphone at a startled listener), a filler not transcribed.
+- The lower half of printed 24 carries a cartoon clipped from The Guardian, Saturday February 27 1988 (a date later than the issue’s own, October 1987; as printed), a filler, kept as an image after the text.
 status: transcribed
 issue_tab: n2-october-1987
 ---
@@ -50,3 +50,7 @@ The award can be used to finance time off work, the purchase or rental of equipm
 The progress of the project will be monitored by the BAA committee and in many cases the funding will be released in stages as objectives are met.
 
 Proposals for project awards should be made to the Projects Officer.
+
+---
+
+![Cartoon headed “The Guardian, Saturday February 27 1988”: a figure shouts “MATHS” through a megaphone, blasting numbers and formulas at a sweating, open-mouthed listener](guardian-cartoon.jpg)

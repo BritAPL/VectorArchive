@@ -12,7 +12,7 @@ tags:
 - development practice
 queries:
 - 'Printed title: “The Simple Art of Software”. The author’s e-mail address, printed in the byline, is omitted as private data.'
-- The Dilbert strip on p.92 is a third-party copyright cartoon and is not reproduced. The APL is printed in a small font; zilde in `fv` is printed `θ`. The functions were not run (`cns` is not defined).
+- The Dilbert strip on p.92 is kept as an image, with its printed copyright line. The APL is printed in a small font; zilde in `fv` is printed `θ`. The functions were not run (`cns` is not defined).
 - 'Kept as printed: “Dashiel Hammett”, “This list this will provoke”, “completedly”.'
 status: transcribed
 issue_tab: n4-april-2003
@@ -236,7 +236,7 @@ XP commits me to writing the simplest code that could possibly work, and pairs m
 
 I’ve done this for one iteration now in my current project, and notice how much easier my life is. Previously I allowed myself freedom to add neat stuff to the system and fretted over what to do and in what order and would it all be ready in time. Now I can spend time only on the simplest possible solution to the user stories; my users know exactly what is coming, and hey, the next iteration is only a week or so away, we can pick up the neat idea then, or not. XP says I’ve been working way too hard.
 
-*[A Dilbert strip, © 2003 United Feature Syndicate, Inc., is not reproduced.]*
+![Dilbert strip in three panels. Dilbert: “I’ll design the system as soon as you give me the user requirements.” Customer: “Better yet, you could build the system, then I’ll tell your boss that it doesn’t meet my needs.” Dilbert: “I don’t mean to frighten you, but you’ll have to do some actual work.” Customer: “That’s crazy talk.”](dilbert.jpg)
 
 ## XP + APL
 

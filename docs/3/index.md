@@ -181,26 +181,26 @@ hide: [toc]
     | 32 | [APL Press Review](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=34) (PDF) | David Preedy |
     | 43 | [APL Product Guide](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=45) (PDF) | Cathy Dargue |
     |  | **RECENT MEETINGS** |  |
-    | 56 | [The Outside World](../art10001090/) (PDF only) | Dick Bowman |
+    | 56 | [The Outside World](../art10001090/) | Dick Bowman |
     |  | **APL 86** |  |
     | 70 | &emsp;[APL enhancements don’t help the spread of APL](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=72) (PDF) |  |
     | 85 | &emsp;[APL Entrepreneurs](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=87) (PDF) |  |
     |  | **GENERAL ARTICLES** |  |
     | 95 | [Steps to a better BASIC](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=97) (PDF) | Anthony Camacho |
-    | 97 | [Coming out of the closet](../art10001100/) (PDF only) | Dick Bowman |
-    | 100 | [The Programmer as Designer, The Designer as Detective](../art10007080/) (PDF only) | Robert Pullman |
-    | 102 | [The Road Not Travelled](../art10001630/) (PDF only) | Sylvia Camacho |
+    | 97 | [Coming out of the closet](../art10001100/) | Dick Bowman |
+    | 100 | [The Programmer as Designer, The Designer as Detective](../art10007080/) | Robert Pullman |
+    | 102 | [The Road Not Travelled](../art10001630/) | Sylvia Camacho |
     |  | **TECHNICAL SECTION** |  |
     | 108 | [Technical Editorial: Mind your language](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=110) (PDF) | Jonathan Barman |
     | 109 | [Technical Correspondence](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=111) (PDF) | Piper, Wiggins |
-    | 111 | [APL Trivia: Wimbock-APL Application Notes](../art10001110/) (PDF only) | Dan Wimbock (!) |
-    | 114 | [Prize Competition: Sweeten your Combinations](../art10010970/) (PDF only) | Derek Wilson |
+    | 111 | [APL Trivia: Wimbock-APL Application Notes](../art10001110/) | Dan Wimbock (!) |
+    | 114 | [Prize Competition: Sweeten your Combinations](../art10010970/) | Derek Wilson |
     | 115 | [Introduction to Technical Contributions](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=117) (PDF) | David Ziemann |
-    | 117 | [Polynomial Curve Fitting](../art10002930/) (PDF only) | JB Douglas |
-    | 120 | [More on “Fast Fibbing”](../art10004350/) (PDF only) | Joseph de Kerf |
-    | 121 | [More Fibbing](../art10009550/) (PDF only) | Alan Sykes |
-    | 123 | [Using Name Association for Data Translation](../art10006790/) (PDF only) | David Piper |
-    | 129 | [Diary of an implementer](../art10002120/) (PDF only) | Paul Chapman |
+    | 117 | [Polynomial Curve Fitting](../art10002930/) | JB Douglas |
+    | 120 | [More on “Fast Fibbing”](../art10004350/) | Joseph de Kerf |
+    | 121 | [More Fibbing](../art10009550/) | Alan Sykes |
+    | 123 | [Using Name Association for Data Translation](../art10006790/) | David Piper |
+    | 129 | [Diary of an implementer](../art10002120/) | Paul Chapman |
     | 139 | [PUBLIC DOMAIN SOFTWARE LIBRARY](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=141) (PDF) |  |
     | 143 | [Index to Advertisers](../3/4/VOL.3-NO.4-APRIL-1987.pdf#page=145) (PDF) |  |
 

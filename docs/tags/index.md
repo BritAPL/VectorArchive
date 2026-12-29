@@ -5,7 +5,7 @@ title: Tags
 
 The articles by subject. An article may carry more than one tag.
 
-[language design](#tag-language-design) (275) · [standards](#tag-standards) (40) · [programming techniques](#tag-programming-techniques) (525) · [performance](#tag-performance) (86) · [system interfaces](#tag-system-interfaces) (196) · [implementations](#tag-implementations) (504) · [applications](#tag-applications) (236) · [data and files](#tag-data-and-files) (87) · [graphics](#tag-graphics) (107) · [user interfaces](#tag-user-interfaces) (155) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (376) · [education](#tag-education) (294) · [development practice](#tag-development-practice) (156) · [APL in perspective](#tag-APL-in-perspective) (169) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (830) · [competitions and puzzles](#tag-competitions-and-puzzles) (142) · [humour](#tag-humour) (62) · [reviews](#tag-reviews) (146)
+[language design](#tag-language-design) (276) · [standards](#tag-standards) (41) · [programming techniques](#tag-programming-techniques) (527) · [performance](#tag-performance) (89) · [system interfaces](#tag-system-interfaces) (198) · [implementations](#tag-implementations) (505) · [applications](#tag-applications) (236) · [data and files](#tag-data-and-files) (88) · [graphics](#tag-graphics) (108) · [user interfaces](#tag-user-interfaces) (155) · [expert systems and AI](#tag-expert-systems-and-AI) (20) · [mathematics and statistics](#tag-mathematics-and-statistics) (378) · [education](#tag-education) (294) · [development practice](#tag-development-practice) (157) · [APL in perspective](#tag-APL-in-perspective) (171) · [conference reports](#tag-conference-reports) (260) · [APL community](#tag-APL-community) (831) · [competitions and puzzles](#tag-competitions-and-puzzles) (143) · [humour](#tag-humour) (63) · [reviews](#tag-reviews) (146)
 
 ## language design { #tag-language-design }
 
@@ -31,6 +31,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:2 [Comparison Tolerance](../art10003370/), Dick Gray
 - 3:3 [Idioms and Problem Solving in APL2 (talk at APL86)](../v3n3-p77-idioms-and-problem-solving-in-apl2/), Alan Graham, John Sullivan
 - 3:3 [Future Directions of APL](../art10006320/), Graham Parkhouse
+- 3:4 [APL Trivia: Wimbock-APL Application Notes](../art10001110/), Dan Wimbock
 - 4:2 [MetaAPL: an APL Preprocessor](../v4n2-p72-metaapl-an-apl-preprocessor/), Glen Tickner, Norval R Oswald
 - 4:3 [Origins](../art10006330/), Graham Parkhouse
 - 4:3 [A Demonstration of Direct Defn](../art10001480/), Anthony Camacho
@@ -302,6 +303,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:2 [Development of APL through Standardization](../art10005110/), David Livingstone
 - 3:3 [General Correspondence](../v3n3-p9-general-correspondence/), Paul Barnetson, Peter Branson, Simon Barker
 - 3:3 [I-APL Technical Specification](../art10011100/), David Ziemann
+- 3:4 [Diary of an implementer](../art10002120/), Paul Chapman
 - 5:1 [A Commentary on APL Development](../art10003980/), Ken Iverson
 - 6:2 [APL Standard Update](../v6n2-p118-apl-standards-update/), David Ziemann
 - 6:2 [Punctuation in APL](../art10004370/), Joseph De Kerf
@@ -368,6 +370,8 @@ The articles by subject. An article may carry more than one tag.
 - 3:3 [Technical Correspondence (Mitchison, Piper, Jackson)](../v3n3-p104-technical-correspondence/), Neil Mitchison, David Piper, Colin Jackson
 - 3:3 [Surely there must be a better way: Ambi-valent Functions](../v3n3-p111-surely-there-must-be-a-better-way/), David Ziemann
 - 3:3 [APL Trivia – Funny Dates](../art10011090/), David Ziemann
+- 3:4 [More on “Fast Fibbing”](../art10004350/), Joseph de Kerf
+- 3:4 [More Fibbing](../art10009550/), Alan Sykes
 - 4:1 [Tree-processing Algorithms](../art10010930/), Anne Wilson
 - 4:1 [Text Inequalities](../art10007090/), Bob Pullman
 - 4:1 [IBM’s Logic Algorithms in Dyalog APL](../art10007030/), Allan Prys-Williams
@@ -870,6 +874,9 @@ The articles by subject. An article may carry more than one tag.
 - 1:4 [Software Reviews: IBM PC/APL, APL\*PLUS/PC and PC/AT, M68000.APL on Sage IV](../v1n4-p54-software-review/), Adrian Smith
 - 3:1 [Benchmarks Updated](../v3n1-p44-pc-benchmarks-updated/), Adrian Smith
 - 3:2 [Technical Correspondence (McDonnell)](../v3n2-p94-technical-correspondence/), Eugene McDonnell
+- 3:4 [More on “Fast Fibbing”](../art10004350/), Joseph de Kerf
+- 3:4 [More Fibbing](../art10009550/), Alan Sykes
+- 3:4 [Using Name Association for Data Translation](../art10006790/), David Piper
 - 4:1 [Faster File Input in TSO](../art10009350/), John Sullivan
 - 4:2 [Hardware Review: the NEC V20 Processor](../v4n2-p51-the-nec-v20-processor/), Adrian Smith
 - 4:2 [Interfacing to PC Assembler (I)](../art10011000/), P. Wortham
@@ -977,6 +984,8 @@ The articles by subject. An article may carry more than one tag.
 - 3:2 [Using quad-FX with Aux Processors](../art10006770/), David Piper
 - 3:3 [Technical Correspondence (Mitchison, Piper, Jackson)](../v3n3-p104-technical-correspondence/), Neil Mitchison, David Piper, Colin Jackson
 - 3:3 [Command-driven Interface for BDAM & QSAM](../art10006780/), David Piper
+- 3:4 [The Outside World](../art10001090/), Dick Bowman
+- 3:4 [Using Name Association for Data Translation](../art10006790/), David Piper
 - 4:1 [Faster File Input in TSO](../art10009350/), John Sullivan
 - 4:2 [Poking the DOS Keyboard Buffer](../art10008210/), Adrian Smith
 - 4:2 [Technical Correspondence (Sullivan, Barker, Branson)](../v4n2-p93-technical-correspondence/), John Sullivan, Simon Barker, Peter Branson
@@ -1202,6 +1211,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:3 [British APL Association Meeting – I-APL, 17 October 1986](../v3n3-p60-i-apl-meeting/), Anthony Camacho
 - 3:3 [Technical Editorial: Interpreters for Debuggers](../v3n3-p102-technical-editorial/), David Ziemann
 - 3:3 [I-APL Technical Specification](../art10011100/), David Ziemann
+- 3:4 [Diary of an implementer](../art10002120/), Paul Chapman
 - 4:1 [News from Sustaining Members](../v4n1-p13-news-from-sustaining-members/), Cathy Dargue
 - 4:1 [APL Product Guide](../v4n1-p37-apl-product-guide/), Cathy Dargue
 - 4:1 [CGI Graphics in Dyalog APL](../art10002860/), Peter Donnelly
@@ -1919,6 +1929,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:1 [An APL Banking Application](../art10003950/), Per Hultin
 - 3:2 [APL and Relational Database, May 23rd 1986 (meeting notes)](../v3n2-p45-apl-and-relational-database/), Adrian Smith
 - 3:3 [Command-driven Interface for BDAM & QSAM](../art10006780/), David Piper
+- 3:4 [Using Name Association for Data Translation](../art10006790/), David Piper
 - 4:1 [Faster File Input in TSO](../art10009350/), John Sullivan
 - 4:2 [Dyalog APL on the IBM 6150](../v4n2-p53-dyalog-apl-on-the-ibm-6150/), Adrian Smith
 - 5:1 [Editorial: Don’t Lose Touch](../v5n1-p3-editorial/), Adrian Smith
@@ -2015,6 +2026,7 @@ The articles by subject. An article may carry more than one tag.
 - 2:3 [GDDM and AP126](../art10006740/), David Piper
 - 2:4 [Computer Graphics ’85 (conference review)](../v2n4-p69-computer-graphics-85/), Bruce Hollamby, Katie Williamson
 - 3:1 [PCs, Graphics & APL](../v3n1-p51-pc-graphics-cards/), Martyn Adams
+- 3:4 [The Outside World](../art10001090/), Dick Bowman
 - 4:1 [CGI Graphics in Dyalog APL](../art10002860/), Peter Donnelly
 - 4:1 [GDDM / AP126 on APL.68000](../art10003030/), David Eastwood
 - 4:1 [Graphics, 20th March 1987 at the Royal Over-Seas League (introduction)](../v4n1-p59-graphics-meeting/), Adrian Smith
@@ -2313,6 +2325,8 @@ The articles by subject. An article may carry more than one tag.
 - 3:1 [Fast Fibbing](../art10009340/), John Sullivan
 - 3:2 [Comparison Tolerance](../art10003370/), Dick Gray
 - 3:3 [Applied Mathematics for Programmers and Mathematics and Programming – Ken Iverson](../v3n3-p36-iverson-mathematics-books-review/), Simon Garland
+- 3:4 [The Outside World](../art10001090/), Dick Bowman
+- 3:4 [Polynomial Curve Fitting](../art10002930/), J B Douglas
 - 4:1 [Bell’s Inequality](../art10001640/), Sylvia Camacho
 - 4:2 [Go Pack your Knapsack](../art10009950/), Norman Thomson
 - 4:3 [Guest Editorial: Computers in Mathematics](../v4n3-p3-editorial-computers-in-mathematics/), Norman Thomson
@@ -2988,6 +3002,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:1 [One Small Step for APL](../art10006020/), David Moffat
 - 3:1 [Plea for naming conventions](../art10002110/), Paul Chapman
 - 3:3 [Technical Editorial: Interpreters for Debuggers](../v3n3-p102-technical-editorial/), David Ziemann
+- 3:4 [The Programmer as Designer, The Designer as Detective](../art10007080/), Robert Pullman
 - 4:1 [Quality Control in Application Development, 20th February 1987 at the Royal Over-Seas League](../v4n1-p54-quality-control-meeting/), Adrian Smith, Anthony Camacho
 - 4:2 [MetaAPL: an APL Preprocessor](../v4n2-p72-metaapl-an-apl-preprocessor/), Glen Tickner, Norval R Oswald
 - 4:2 [Workspace Management](../art10001160/), Peter Branson
@@ -3170,6 +3185,8 @@ The articles by subject. An article may carry more than one tag.
 - 3:3 [APL Debate: What is APL Thinking?](../v3n3-p66-apl-debate-what-is-apl-thinking/), David Preedy
 - 3:3 [Steps To A Better BASIC — Everything AND the kitchen sink (reprint from Datalink)](../v3n3-p95-steps-to-a-better-basic/), Anthony Camacho
 - 3:3 [Future Directions of APL](../art10006320/), Graham Parkhouse
+- 3:4 [Coming out of the closet: taking the Message to the People](../art10001100/), Dick Bowman
+- 3:4 [The Road Not Travelled](../art10001630/), Sylvia Camacho
 - 4:1 [Editorial: Professionalism and spreading the word](../v4n1-p3-editorial-professionalism/), Anthony Camacho
 - 4:2 [General Correspondence](../v4n2-p9-general-correspondence/), Dick Bowman, Richard L. Connor, E J Sargeant, Barrie Webster, Henri Brudzewsky, George MacLeod
 - 4:3 [Origins](../art10006330/), Graham Parkhouse
@@ -3695,6 +3712,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:3 [Reviews Section](../v3n3-p35-reviews-section/)
 - 3:3 [British APL Association Meeting – I-APL, 17 October 1986](../v3n3-p60-i-apl-meeting/), Anthony Camacho
 - 3:3 [The British APL Association Public Domain Software Library](../v3n3-p133-public-domain-software-library/)
+- 3:4 [Coming out of the closet: taking the Message to the People](../art10001100/), Dick Bowman
 - 4:1 [Editorial: Professionalism and spreading the word](../v4n1-p3-editorial-professionalism/), Anthony Camacho
 - 4:1 [Quick-reference diary](../v4n1-p6-quick-reference-diary/), David Preedy
 - 4:1 [Minutes of the AGM of the British APL Association held on 5 June 1987](../v4n1-p9-minutes-of-agm-1987/), Anthony Camacho
@@ -4430,6 +4448,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:2 [APL86 Competition Review](../art10011070/), David Ziemann
 - 3:2 [Prize Competition: Photo Caption Contest](../v3n2-p108-photo-caption-contest/), Dave Ziemann
 - 3:3 [Competition Result – Watch Your Step](../v3n3-p107-competition-result-watch-your-step/), David Ziemann
+- 3:4 [Prize Competition: Sweeten your Combinations](../art10010970/), Derek Wilson
 - 4:1 [Caption Competition](../v4n1-p23-photo-caption-competition/)
 - 4:2 [Prize Competition Result: APL86 Photo Caption](../v4n2-p90-photo-caption-competition-result/), Dave Ziemann
 - 4:3 [Sweet Combinations (Result)](../art10010980/), Derek Wilson
@@ -4577,6 +4596,7 @@ The articles by subject. An article may carry more than one tag.
 - 3:2 [Prize Competition: Photo Caption Contest](../v3n2-p108-photo-caption-contest/), Dave Ziemann
 - 3:3 [Steps To A Better BASIC — Everything AND the kitchen sink (reprint from Datalink)](../v3n3-p95-steps-to-a-better-basic/), Anthony Camacho
 - 3:3 [APL Trivia – Funny Dates](../art10011090/), David Ziemann
+- 3:4 [APL Trivia: Wimbock-APL Application Notes](../art10001110/), Dan Wimbock
 - 4:1 [Caption Competition](../v4n1-p23-photo-caption-competition/)
 - 4:2 [Prize Competition Result: APL86 Photo Caption](../v4n2-p90-photo-caption-competition-result/), Dave Ziemann
 - 4:4 [Dissembling](../art10003240/), Allan Gay
